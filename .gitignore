@@ -1,0 +1,31 @@
+# Generated output
+output/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Sensitive files
+.env
+*.key
+*.pem
+*.env.local
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.log
+
+# ZIP archives
+*.zip

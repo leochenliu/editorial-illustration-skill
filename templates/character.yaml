@@ -1,0 +1,14 @@
+character_id: panda_ai_v1
+immutable:
+  species: Panda
+  body_ratio: "1:2.8"
+  face: Round
+  costume: Orange Hoodie
+  logo: AI
+  palette: Orange White Yellow
+  style: Editorial Flat
+mutable:
+  pose: any
+  expression: any
+  props: any
+  scene: any
